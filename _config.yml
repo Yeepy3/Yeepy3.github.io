@@ -21,6 +21,8 @@ baseurl: ""
 
 # Build settings
 markdown: kramdown
+# Show publications dated in a future year (e.g., accepted 2027 conference papers).
+future: true
 plugins:
   - jekyll-email-protect
 
