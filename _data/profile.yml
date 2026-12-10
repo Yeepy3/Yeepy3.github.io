@@ -9,7 +9,7 @@ positions:
 
 email: "ychoi149@ucr.edu"
 cv_link: /assets/files/YubinChoi_CV.pdf
-gscholar: CZK0RvQAAAAJ&hl  # This is an example, replace it with your own Google Scholar ID
+gscholar: "https://scholar.google.com/citations?user=VbeaST14ld4C&hl=en"  # This is an example, replace it with your own Google Scholar ID
 github: Yubin-OP
 # twitter: your_twitter_id  # Do not include the '@' symbol
 # wechat_qrcode: /assets/images/etc/wechat.jpg
@@ -21,16 +21,17 @@ linkedin: yubin-choi-20337b2b3
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  Hi! I am a Ph.D. student in the Department of Electrical and Computer Engineering (ECE) at the
+    I am a Ph.D. student in Electrical and Computer Engineering at the
     <a href="https://www.ucr.edu/">University of California, Riverside</a>,
-    advised by <a href="https://hangqiu.github.io/">Prof. Hang Qiu</a> (<a href="https://cisl.ucr.edu/">CISL</a>)
+    where I work with <a href="https://hangqiu.github.io/">Prof. Hang Qiu</a> (<a href="https://cisl.ucr.edu/">CISL</a>)
     and <a href="https://cs.ucr.edu/~ztan/">Prof. Zhaowei Tan</a>.
-    Previously, I was a researcher at the <a href="https://inmc.snu.ac.kr/en/">Institute of New Media and Communications (INMC)</a>,
-    <a href="https://en.snu.ac.kr/">Seoul National University (SNU)</a>.
+    Before joining UCR, I was a researcher at the <a href="https://inmc.snu.ac.kr/en/">Institute of New Media and Communications (INMC)</a>,
+    <a href="https://en.snu.ac.kr/">Seoul National University</a>.
   </p>
   <p>
-    My research focuses on AI-driven communications and networking for Cyber-Physical Systems (CPS), with an emphasis on cooperative autonomous driving and robotics.
-    I design resilient, low-latency edge computing systems that empower the next generation of autonomous agents.
+    My research lies at the intersection of wireless networking, machine learning, and cyber-physical systems (CPS).
+    I am particularly interested in communication and edge-computing systems for cooperative autonomous driving and robotics,
+    where connected agents must exchange information reliably and with low latency to act on it in time.
   </p>
 
 portrait_url: /assets/images/photos/Profile.jpeg
