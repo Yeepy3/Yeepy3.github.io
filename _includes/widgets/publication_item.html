@@ -12,6 +12,8 @@
             <h5 class="mt-0 mb-1 font-weight-normal">{% if item.title_link %}<a href="{{ item.title_link }}" target="_blank">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h5>
             <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
             <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
+{% if item.acceptance %}<p class="mt-0 mb-0 small text-muted">Acceptance ratio: {{ item.acceptance }}</p>{% endif %}
+{% if item.impact_factor %}<p class="mt-0 mb-0 small text-muted">Impact Factor: {{ item.impact_factor }}</p>{% endif %}
             <p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>
             
             <p class="small pb-0 mb-0 lh-125 text-muted abstract-links">
@@ -36,6 +38,8 @@
                 <h5 class="mt-0 mb-1 font-weight-normal">{% if item.title_link %}<a href="{{ item.title_link }}" target="_blank">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h5>
                 <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
                 <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
+{% if item.acceptance %}<p class="mt-0 mb-0 small text-muted">Acceptance ratio: {{ item.acceptance }}</p>{% endif %}
+{% if item.impact_factor %}<p class="mt-0 mb-0 small text-muted">Impact Factor: {{ item.impact_factor }}</p>{% endif %}
                 <p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>
                 
                 <p class="small pb-0 mb-0 lh-125 text-muted abstract-links">

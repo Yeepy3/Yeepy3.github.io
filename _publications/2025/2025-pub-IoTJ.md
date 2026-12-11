@@ -8,6 +8,7 @@ pub:            "IEEE Internet of Things Journal (IoTJ)"
 # pub_post:       'Under review.'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 pub_date:       "2025"
+impact_factor:  "8.9 (Q1)"
 # semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 # abstract: >-
 #   Recent advances in electric vehicles, robots, and
