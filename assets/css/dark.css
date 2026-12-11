@@ -1,0 +1,87 @@
+/* Dark mode: active when <html data-theme="dark"> (set by assets/js/theme.js). */
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --dm-bg: #0f1216;
+    --dm-surface: #1a1e24;
+    --dm-border: #2d333b;
+    --dm-text: #e3e6ea;
+    --dm-muted: #9aa3ad;
+    --dm-link: #6cb2ff;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .bg-light {
+    background-color: var(--dm-bg) !important;
+    color: var(--dm-text);
+}
+
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .list-group-item,
+html[data-theme="dark"] .modal-content {
+    background-color: var(--dm-surface) !important;
+    color: var(--dm-text);
+}
+
+/* Mobile publication rows use an inline white overlay. */
+html[data-theme="dark"] .publication-overlay {
+    background-color: rgba(26, 30, 36, 0.92) !important;
+}
+
+html[data-theme="dark"] .text-body,
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3,
+html[data-theme="dark"] h4, html[data-theme="dark"] h5, html[data-theme="dark"] h6 {
+    color: var(--dm-text) !important;
+}
+
+html[data-theme="dark"] .text-muted {
+    color: var(--dm-muted) !important;
+}
+
+html[data-theme="dark"] a {
+    color: var(--dm-link);
+}
+
+html[data-theme="dark"] .border,
+html[data-theme="dark"] .border-top,
+html[data-theme="dark"] .border-bottom,
+html[data-theme="dark"] .border-gray,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] hr {
+    border-color: var(--dm-border) !important;
+}
+
+html[data-theme="dark"] .navbar.bg-dark {
+    background-color: #0a0c0f !important;
+}
+
+html[data-theme="dark"] .alert-warning {
+    background-color: #3a3113;
+    border-color: #5c4d1a;
+    color: #f3dc8a;
+}
+
+html[data-theme="dark"] .nav-pills .nav-link:not(.active) {
+    color: var(--dm-muted);
+}
+
+/* Soften bright white figures a little. */
+html[data-theme="dark"] img.lazy,
+html[data-theme="dark"] .card-img-top {
+    filter: brightness(0.9);
+}
+
+/* Theme toggle button in the navbar */
+.theme-toggle {
+    background: none;
+    border: 0;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 0.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+.theme-toggle:hover,
+.theme-toggle:focus {
+    color: #fff;
+    outline: none;
+}

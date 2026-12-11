@@ -30,7 +30,8 @@ short_bio: >-
   </p>
   <p>
     My research lies at the intersection of wireless networking, machine learning, and cyber-physical systems (CPS).
-    I am particularly interested in communication and edge-computing systems for cooperative autonomous driving and robotics,
+    Previously, I have also worked on power line communication (PLC), UAV networks, and physical-layer (PHY) techniques, including LoRa, integrated sensing and communication (ISAC), and CSI feedback.
+    Currently, I am particularly interested in communication and edge-computing systems for cooperative autonomous driving and robotics,
     where connected agents must exchange information reliably and with low latency to act on it in time.
   </p>
 
