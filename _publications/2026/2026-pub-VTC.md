@@ -1,4 +1,5 @@
 ---
+title_link: "https://ieeexplore.ieee.org/document/11757796"
 title:          "Escaping from the Shadow: Bottleneck-Aware UAV Placement for High-Throughput Relaying"
 date:           2026-03-18 10:10:00 +0800
 selected:       true

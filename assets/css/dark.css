@@ -85,3 +85,10 @@ html[data-theme="dark"] .card-img-top {
     color: #fff;
     outline: none;
 }
+
+html[data-theme="dark"] .pub-title a {
+    color: #8ac2ff;
+}
+html[data-theme="dark"] .pub-title a:hover {
+    color: #b3d8ff;
+}

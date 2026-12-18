@@ -29,10 +29,12 @@ short_bio: >-
     <a href="https://en.snu.ac.kr/">Seoul National University</a>.
   </p>
   <p>
-    My research lies at the intersection of wireless networking, machine learning, and cyber-physical systems (CPS).
-    Previously, I have also worked on power line communication (PLC), UAV networks, and physical-layer (PHY) techniques, including LoRa, integrated sensing and communication (ISAC), and CSI feedback.
-    Currently, I am particularly interested in communication and edge-computing systems for cooperative autonomous driving and robotics,
-    where connected agents must exchange information reliably and with low latency to act on it in time.
+    My research focuses on networking systems for connected agents in the physical world.
+    Previously, I worked on UAV networks and physical-layer communication, including integrated sensing and communication (ISAC).
+    My current research explores cooperative perception, O-RAN, and V2X, with an emphasis on efficient information exchange and practical deployment challenges.
+  </p>
+  <p>
+    Looking ahead, I aim to design and build networking systems that enable autonomous vehicles, robots, and XR devices to interact and collaborate reliably in real-world environments.
   </p>
 
 portrait_url: /assets/images/photos/Profile.jpeg

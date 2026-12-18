@@ -90,3 +90,11 @@ div.lazy {
     font-family: Source Code Pro, monospace;
 }
 
+
+/* Publication title links: light blue */
+.pub-title a {
+    color: #4f9cf0;
+}
+.pub-title a:hover {
+    color: #2f7fd8;
+}
